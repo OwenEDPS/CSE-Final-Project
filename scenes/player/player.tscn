@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://jwsvx25ss8tm"]
 
 [ext_resource type="Texture2D" uid="uid://bsqfkh0po1gm" path="res://BEAR/Characters/player/player_down.png" id="1_lvxji"]
+[ext_resource type="Script" uid="uid://cbs0r5kvpqc8q" path="res://scripts/player.gd" id="1_p47bc"]
 [ext_resource type="Texture2D" uid="uid://cksprc1cj6rpk" path="res://BEAR/Characters/player/player_idle.png" id="2_p47bc"]
 [ext_resource type="Texture2D" uid="uid://bxcm43clivjfn" path="res://BEAR/Characters/player/player_up.png" id="3_75vfm"]
 [ext_resource type="Texture2D" uid="uid://qiowka56jhk" path="res://BEAR/Characters/player/player_run.png" id="4_0owmy"]
@@ -231,7 +232,12 @@ animations = [{
 "speed": 12.0
 }]
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=2098228984]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lvxji"]
+radius = 7.0
+height = 18.0
+
+[node name="Player" type="CharacterBody2D" unique_id=2098228984]
+script = ExtResource("1_p47bc")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=929774724]
 position = Vector2(0, -7)
@@ -240,5 +246,10 @@ animation = &"fall"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=58160143]
+shape = SubResource("CapsuleShape2D_lvxji")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1306641482]
+limit_left = 0
+limit_bottom = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
