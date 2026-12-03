@@ -251,5 +251,6 @@ shape = SubResource("CapsuleShape2D_lvxji")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1306641482]
 limit_left = 0
 limit_bottom = 0
+limit_smoothed = true
 position_smoothing_enabled = true
 position_smoothing_speed = 8.0
