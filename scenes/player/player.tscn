@@ -2,9 +2,26 @@
 
 [ext_resource type="Texture2D" uid="uid://bsqfkh0po1gm" path="res://BEAR/Characters/player/player_down.png" id="1_lvxji"]
 [ext_resource type="Script" uid="uid://cbs0r5kvpqc8q" path="res://scripts/player.gd" id="1_p47bc"]
+[ext_resource type="Texture2D" uid="uid://j07s0r7ahroy" path="res://BEAR/Characters/player/player_doublejump.png" id="2_75vfm"]
 [ext_resource type="Texture2D" uid="uid://cksprc1cj6rpk" path="res://BEAR/Characters/player/player_idle.png" id="2_p47bc"]
 [ext_resource type="Texture2D" uid="uid://bxcm43clivjfn" path="res://BEAR/Characters/player/player_up.png" id="3_75vfm"]
 [ext_resource type="Texture2D" uid="uid://qiowka56jhk" path="res://BEAR/Characters/player/player_run.png" id="4_0owmy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0owmy"]
+atlas = ExtResource("2_75vfm")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qxvo"]
+atlas = ExtResource("2_75vfm")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5q8fn"]
+atlas = ExtResource("2_75vfm")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wva7c"]
+atlas = ExtResource("2_75vfm")
+region = Rect2(192, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qek5x"]
 atlas = ExtResource("1_lvxji")
@@ -126,6 +143,23 @@ region = Rect2(576, 0, 64, 64)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_0owmy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qxvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5q8fn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wva7c")
+}],
+"loop": 0,
+"name": &"double_jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_qek5x")
 }, {
 "duration": 1.0,
@@ -242,7 +276,7 @@ script = ExtResource("1_p47bc")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=929774724]
 position = Vector2(0, -7)
 sprite_frames = SubResource("SpriteFrames_rxkw5")
-animation = &"fall"
+animation = &"double_jump"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=58160143]
