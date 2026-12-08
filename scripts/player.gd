@@ -40,6 +40,7 @@ func _physics_process(delta: float) -> void:
 	# Press the restart key to start the level over.
 	if Input.is_action_just_pressed("restart"):
 		restart()
+		return  # Stop here: the old level is already gone, so don't try to move.
 
 	# Get the input direction: -1 = left, 1 = right, 0 = none.
 	var direction := Input.get_axis("move_left", "move_right")
@@ -53,6 +54,7 @@ func _physics_process(delta: float) -> void:
 	# Fell off the level? Start over.
 	if position.y > FALL_LIMIT:
 		restart()
+		return
 
 	# --- Animations (after moving, so they match what actually happened) ---
 
