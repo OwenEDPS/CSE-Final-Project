@@ -5,6 +5,7 @@ const SPEED = 150
 const JUMP_VELOCITY = -300.0         # Negative = up. About 3 tiles high.
 const DOUBLE_JUMP_VELOCITY = -250.0  # The air jump is a little weaker.
 const MAX_AIR_JUMPS = 1              # 1 = double jump. 2 = triple jump, etc.
+const FALL_LIMIT = 100.0             # Falling below this Y restarts the level. Floor is at y = 0.
 
 var air_jumps_left = 0      # How many jumps we have left while in the air.
 var did_double_jump = false # Used to pick the double jump animation.
@@ -29,6 +30,17 @@ func _physics_process(delta: float) -> void:
 			air_jumps_left -= 1
 			did_double_jump = true
 
+	# Drop down through a one-way platform.
+	# Nudging the bear 2 pixels down puts it slightly inside the platform,
+	# and one-way collision ignores things that are already inside it.
+	# On normal solid ground this does nothing (the bear just gets pushed back up).
+	if Input.is_action_just_pressed("move_down") and is_on_floor():
+		position.y += 2
+
+	# Press the restart key to start the level over.
+	if Input.is_action_just_pressed("restart"):
+		restart()
+
 	# Get the input direction: -1 = left, 1 = right, 0 = none.
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction:
@@ -37,6 +49,10 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+
+	# Fell off the level? Start over.
+	if position.y > FALL_LIMIT:
+		restart()
 
 	# --- Animations (after moving, so they match what actually happened) ---
 
@@ -59,3 +75,9 @@ func _physics_process(delta: float) -> void:
 		$AnimatedSprite2D.play("run")
 	else:
 		$AnimatedSprite2D.play("idle")
+
+
+# Restart the level. Anything can call this: falling off, the flag,
+# and later spikes or enemies (they just call body.restart()).
+func restart() -> void:
+	get_tree().reload_current_scene()
