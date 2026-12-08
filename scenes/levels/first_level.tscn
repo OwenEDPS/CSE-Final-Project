@@ -2,6 +2,7 @@
 
 [ext_resource type="TileSet" uid="uid://q42y47dl2ltd" path="res://scenes/levels/main_tileset.tres" id="1_gy01a"]
 [ext_resource type="PackedScene" uid="uid://jwsvx25ss8tm" path="res://scenes/player/player.tscn" id="2_r7qys"]
+[ext_resource type="PackedScene" uid="uid://vphwlrkmm5s7" path="res://scenes/levels/flag.tscn" id="3_r7qys"]
 
 [node name="First Level" type="Node2D" unique_id=1307019866]
 
@@ -11,3 +12,6 @@ tile_set = ExtResource("1_gy01a")
 
 [node name="Player" parent="." unique_id=2098228984 instance=ExtResource("2_r7qys")]
 position = Vector2(33, -32)
+
+[node name="flag" parent="." unique_id=721959742 instance=ExtResource("3_r7qys")]
+position = Vector2(448, -16)
