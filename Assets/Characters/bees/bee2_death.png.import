@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brx66wd8fxqd6"
-path="res://.godot/imported/bee2_death.png-fb91ee7c648a147b188f947628edd63e.ctex"
+path="res://.godot/imported/bee2_death.png-ea38b97c0e9fe56c87ffddca4441a45b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/Characters/bees/bee2_death.png"
-dest_files=["res://.godot/imported/bee2_death.png-fb91ee7c648a147b188f947628edd63e.ctex"]
+source_file="res://Assets/Characters/bees/bee2_death.png"
+dest_files=["res://.godot/imported/bee2_death.png-ea38b97c0e9fe56c87ffddca4441a45b.ctex"]
 
 [params]
 

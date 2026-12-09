@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://vphwlrkmm5s7"]
 
-[ext_resource type="Texture2D" uid="uid://m1qy726wlb57" path="res://BEAR/Enviro/flag1.png" id="1_fypjk"]
+[ext_resource type="Texture2D" uid="uid://m1qy726wlb57" path="res://Assets/Enviro/flag1.png" id="1_fypjk"]
 [ext_resource type="Script" uid="uid://c5qdb5cqyrxun" path="res://scripts/flag.gd" id="1_hf0jp"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hf0jp"]

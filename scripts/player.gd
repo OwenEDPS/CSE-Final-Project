@@ -65,4 +65,4 @@ func _physics_process(delta: float) -> void:
 		$AnimatedSprite2D.play("idle")
 
 func restart() -> void:
-	get_tree().reload_current_scene()
+	get_tree().reload_current_scene.call_deferred()

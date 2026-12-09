@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmcnmmt2f1ky5"
-path="res://.godot/imported/coin_idle.png-ef114c2e38d0e8fe10d9054cf5efa4df.ctex"
+path="res://.godot/imported/coin_idle.png-26352305ec9aad3b450b064a2ba9b547.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/pickups/coin_idle.png"
-dest_files=["res://.godot/imported/coin_idle.png-ef114c2e38d0e8fe10d9054cf5efa4df.ctex"]
+source_file="res://Assets/pickups/coin_idle.png"
+dest_files=["res://.godot/imported/coin_idle.png-26352305ec9aad3b450b064a2ba9b547.ctex"]
 
 [params]
 

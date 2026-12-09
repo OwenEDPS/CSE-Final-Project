@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsrocbr0xdltv"
-path="res://.godot/imported/spike1_out.png-3c6eb0cf6e0bdcea617899dac683c24c.ctex"
+path="res://.godot/imported/spike1_out.png-c4aa2928de0e0fe2dbcf102f2be84108.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/Enviro/spike1_out.png"
-dest_files=["res://.godot/imported/spike1_out.png-3c6eb0cf6e0bdcea617899dac683c24c.ctex"]
+source_file="res://Assets/Enviro/spike1_out.png"
+dest_files=["res://.godot/imported/spike1_out.png-c4aa2928de0e0fe2dbcf102f2be84108.ctex"]
 
 [params]
 

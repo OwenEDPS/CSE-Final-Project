@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d41pas4wcld1"
-path="res://.godot/imported/marmite.png-da74abc906f33dc2b9af968fb7ed69e1.ctex"
+path="res://.godot/imported/marmite.png-226c7e6e4d234e595722c17cf0a9b77d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/Enviro/cook/marmite.png"
-dest_files=["res://.godot/imported/marmite.png-da74abc906f33dc2b9af968fb7ed69e1.ctex"]
+source_file="res://Assets/Enviro/cook/marmite.png"
+dest_files=["res://.godot/imported/marmite.png-226c7e6e4d234e595722c17cf0a9b77d.ctex"]
 
 [params]
 

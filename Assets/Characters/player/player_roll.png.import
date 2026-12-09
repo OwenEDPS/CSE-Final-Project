@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bj6wix4fvm77o"
-path="res://.godot/imported/player_roll.png-6e297b20e9ce92c29dbed8c562221710.ctex"
+path="res://.godot/imported/player_roll.png-9e81619635a9d2c43404a9da94a4cfd9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/Characters/player/player_roll.png"
-dest_files=["res://.godot/imported/player_roll.png-6e297b20e9ce92c29dbed8c562221710.ctex"]
+source_file="res://Assets/Characters/player/player_roll.png"
+dest_files=["res://.godot/imported/player_roll.png-9e81619635a9d2c43404a9da94a4cfd9.ctex"]
 
 [params]
 

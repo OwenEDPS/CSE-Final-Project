@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vq4cb3av6awj"
-path="res://.godot/imported/honeypot_destroy.png-90092f972e1623eb69cd27580904b070.ctex"
+path="res://.godot/imported/honeypot_destroy.png-3b1cfc6a6b7e2b818bdd8d349a78cab4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/pickups/honeypot_destroy.png"
-dest_files=["res://.godot/imported/honeypot_destroy.png-90092f972e1623eb69cd27580904b070.ctex"]
+source_file="res://Assets/pickups/honeypot_destroy.png"
+dest_files=["res://.godot/imported/honeypot_destroy.png-3b1cfc6a6b7e2b818bdd8d349a78cab4.ctex"]
 
 [params]
 

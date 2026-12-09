@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dve3dcaan0mun"
-path="res://.godot/imported/tiledBG1.png-0c1afdea13277f1db72fdb162a622ac7.ctex"
+path="res://.godot/imported/tiledBG1.png-f3a85b41b532b85f9a839147a03d03e9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/Enviro/tiledBG1.png"
-dest_files=["res://.godot/imported/tiledBG1.png-0c1afdea13277f1db72fdb162a622ac7.ctex"]
+source_file="res://Assets/Enviro/tiledBG1.png"
+dest_files=["res://.godot/imported/tiledBG1.png-f3a85b41b532b85f9a839147a03d03e9.ctex"]
 
 [params]
 

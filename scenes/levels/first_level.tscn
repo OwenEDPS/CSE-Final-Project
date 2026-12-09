@@ -1,17 +1,24 @@
 [gd_scene format=4 uid="uid://bdtgccipj8i1j"]
 
 [ext_resource type="TileSet" uid="uid://q42y47dl2ltd" path="res://scenes/levels/main_tileset.tres" id="1_gy01a"]
-[ext_resource type="Texture2D" uid="uid://dxhwh8anj6h1s" path="res://BEAR/Enviro/forest-8746907_1280.png" id="1_hkalp"]
+[ext_resource type="Texture2D" uid="uid://dxhwh8anj6h1s" path="res://Assets/Enviro/forest-8746907_1280.png" id="1_hkalp"]
 [ext_resource type="PackedScene" uid="uid://jwsvx25ss8tm" path="res://scenes/player/player.tscn" id="2_r7qys"]
 [ext_resource type="PackedScene" uid="uid://vphwlrkmm5s7" path="res://scenes/levels/flag.tscn" id="3_r7qys"]
 
 [node name="First Level" type="Node2D" unique_id=1307019866]
 
-[node name="backround" type="TextureRect" parent="." unique_id=165127495]
-offset_top = -640.0
-offset_right = 1280.0
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=330542388]
+layer = -1
+
+[node name="backround" type="TextureRect" parent="CanvasLayer" unique_id=165127495]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("1_hkalp")
-stretch_mode = 1
+expand_mode = 1
+stretch_mode = 6
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1197340884]
 tile_map_data = PackedByteArray("AAABAP//AAAAAAAAAAACAP//AAABAAAAAAADAP//AAACAAAAAAAEAP//AAAAAAAAAAAFAP//AAABAAAAAAAGAP//AAACAAAAAAAIAP//AAABAAAAAAAJAP//AAACAAAAAAAKAP//AAACAAAAAAAHAP//AAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAABAAAAAAANAP//AAAAAAAAAAAOAP//AAABAAAAAAAPAP//AAACAAAAAAAQAP//AAAAAAAAAAARAP//AAABAAAAAAASAP//AAACAAAAAAATAP//AAAAAAAAAAAUAP//AAABAAAAAAAVAP//AAACAAAAAAAWAP//AAAAAAAAAAAXAP//AAABAAAAAAAYAP//AAAAAAAAAAAaAP//AAACAAAAAAAbAP//AAABAAAAAAAcAP//AAACAAAAAAAZAP//AAABAAAAAAASAP3/AAAAAAAAAAATAP3/AAABAAAAAAAUAP3/AAACAAAAAAAWAPz/AAAAAAAAAAAXAPz/AAABAAAAAAAYAPz/AAACAAAAAAAIAP3/AQAAAAAAAAAIAP7/AQAAAAEAAAAJAP3/AQABAAAAAAAJAP7/AQABAAEAAAANAP3/AwACAAEAADANAP7/AwACAAAAADAOAP3/AwABAAEAADAOAP7/AwABAAAAADAMAPr/AwADAAQAADANAPz/AwACAAIAADANAPv/AwACAAMAADANAPr/AwACAAQAADAOAPz/AwABAAIAADAOAPv/AwABAAMAADAOAPr/AwABAAQAADAPAPr/AwAAAAQAADARAPj/AwADAAQAADASAPz/AwACAAAAADASAPv/AwACAAEAADASAPr/AwACAAIAADASAPn/AwACAAMAADASAPj/AwACAAQAADATAPz/AwABAAAAADATAPv/AwABAAEAADATAPr/AwABAAIAADATAPn/AwABAAMAADATAPj/AwABAAQAADAUAPj/AwAAAAQAADAWAPf/AwADAAQAADAXAPv/AwACAAAAADAXAPr/AwACAAEAADAXAPn/AwACAAIAADAXAPj/AwACAAMAADAXAPf/AwACAAQAADAYAPv/AwABAAAAADAYAPr/AwABAAEAADAYAPn/AwABAAIAADAYAPj/AwABAAMAADAYAPf/AwABAAQAADAZAPf/AwAAAAQAADA=")

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgxbddyoc8fb4"
-path="res://.godot/imported/bee2_idle.png-ff67d8b3cd13621edb498a743ad34470.ctex"
+path="res://.godot/imported/bee2_idle.png-279e83f6499d6cfff735b040f8a22667.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BEAR/Characters/bees/bee2_idle.png"
-dest_files=["res://.godot/imported/bee2_idle.png-ff67d8b3cd13621edb498a743ad34470.ctex"]
+source_file="res://Assets/Characters/bees/bee2_idle.png"
+dest_files=["res://.godot/imported/bee2_idle.png-279e83f6499d6cfff735b040f8a22667.ctex"]
 
 [params]
 
