@@ -1,7 +1,10 @@
 [gd_scene format=4 uid="uid://bdtgccipj8i1j"]
 
 [ext_resource type="TileSet" uid="uid://q42y47dl2ltd" path="res://scenes/levels/main_tileset.tres" id="1_gy01a"]
-[ext_resource type="Texture2D" uid="uid://dxhwh8anj6h1s" path="res://Assets/Enviro/forest-8746907_1280.png" id="1_hkalp"]
+[ext_resource type="Texture2D" path="res://Assets/Backgrounds/sky.png" id="4_sky"]
+[ext_resource type="Texture2D" path="res://Assets/Backgrounds/far.png" id="5_far"]
+[ext_resource type="Texture2D" path="res://Assets/Backgrounds/mid.png" id="6_mid"]
+[ext_resource type="Texture2D" path="res://Assets/Backgrounds/near.png" id="7_near"]
 [ext_resource type="PackedScene" uid="uid://jwsvx25ss8tm" path="res://scenes/player/player.tscn" id="2_r7qys"]
 [ext_resource type="PackedScene" uid="uid://vphwlrkmm5s7" path="res://scenes/levels/flag.tscn" id="3_r7qys"]
 
@@ -16,9 +19,36 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_hkalp")
+texture = ExtResource("4_sky")
 expand_mode = 1
 stretch_mode = 6
+
+[node name="FarMountains" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.15, 0.15)
+scroll_offset = Vector2(0, -40.5)
+repeat_size = Vector2(480, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="FarMountains"]
+texture = ExtResource("5_far")
+centered = false
+
+[node name="MidTrees" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.35, 0.35)
+scroll_offset = Vector2(0, -94.5)
+repeat_size = Vector2(480, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="MidTrees"]
+texture = ExtResource("6_mid")
+centered = false
+
+[node name="NearTrees" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.6, 0.6)
+scroll_offset = Vector2(0, -162)
+repeat_size = Vector2(480, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="NearTrees"]
+texture = ExtResource("7_near")
+centered = false
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1197340884]
 tile_map_data = PackedByteArray("AAABAP//AAAAAAAAAAACAP//AAABAAAAAAADAP//AAACAAAAAAAEAP//AAAAAAAAAAAFAP//AAABAAAAAAAGAP//AAACAAAAAAAIAP//AAABAAAAAAAJAP//AAACAAAAAAAKAP//AAACAAAAAAAHAP//AAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAABAAAAAAANAP//AAAAAAAAAAAOAP//AAABAAAAAAAPAP//AAACAAAAAAAQAP//AAAAAAAAAAARAP//AAABAAAAAAASAP//AAACAAAAAAATAP//AAAAAAAAAAAUAP//AAABAAAAAAAVAP//AAACAAAAAAAWAP//AAAAAAAAAAAXAP//AAABAAAAAAAYAP//AAAAAAAAAAAaAP//AAACAAAAAAAbAP//AAABAAAAAAAcAP//AAACAAAAAAAZAP//AAABAAAAAAASAP3/AAAAAAAAAAATAP3/AAABAAAAAAAUAP3/AAACAAAAAAAWAPz/AAAAAAAAAAAXAPz/AAABAAAAAAAYAPz/AAACAAAAAAAIAP3/AQAAAAAAAAAIAP7/AQAAAAEAAAAJAP3/AQABAAAAAAAJAP7/AQABAAEAAAANAP3/AwACAAEAADANAP7/AwACAAAAADAOAP3/AwABAAEAADAOAP7/AwABAAAAADAMAPr/AwADAAQAADANAPz/AwACAAIAADANAPv/AwACAAMAADANAPr/AwACAAQAADAOAPz/AwABAAIAADAOAPv/AwABAAMAADAOAPr/AwABAAQAADAPAPr/AwAAAAQAADARAPj/AwADAAQAADASAPz/AwACAAAAADASAPv/AwACAAEAADASAPr/AwACAAIAADASAPn/AwACAAMAADASAPj/AwACAAQAADATAPz/AwABAAAAADATAPv/AwABAAEAADATAPr/AwABAAIAADATAPn/AwABAAMAADATAPj/AwABAAQAADAUAPj/AwAAAAQAADAWAPf/AwADAAQAADAXAPv/AwACAAAAADAXAPr/AwACAAEAADAXAPn/AwACAAIAADAXAPj/AwACAAMAADAXAPf/AwACAAQAADAYAPv/AwABAAAAADAYAPr/AwABAAEAADAYAPn/AwABAAIAADAYAPj/AwABAAMAADAYAPf/AwABAAQAADAZAPf/AwAAAAQAADA=")
