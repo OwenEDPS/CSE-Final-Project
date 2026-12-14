@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://clfwkweqwsdcg" path="res://Assets/Enviro/wall1.png" id="3_t7q1a"]
 [ext_resource type="Texture2D" uid="uid://c0t31b1olbcv2" path="res://Assets/Enviro/smallground2.png" id="4_t7q1a"]
 [ext_resource type="Texture2D" uid="uid://dv1vbiab6c2mh" path="res://Assets/Enviro/smallground2bar.png" id="5_lafx3"]
+[ext_resource type="PackedScene" uid="uid://darmr8okf7e6u" path="res://scenes/hazards/spike.tscn" id="6_lafx3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lafx3"]
 texture = ExtResource("1_nd66o")
@@ -83,6 +84,10 @@ texture = ExtResource("5_lafx3")
 0:4/0 = 0
 1:4/0 = 0
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_ijg7i"]
+resource_name = "spike"
+scenes/1/scene = ExtResource("6_lafx3")
+
 [resource]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_lafx3")
@@ -90,3 +95,4 @@ sources/1 = SubResource("TileSetAtlasSource_ijg7i")
 sources/2 = SubResource("TileSetAtlasSource_126pe")
 sources/3 = SubResource("TileSetAtlasSource_sxerb")
 sources/4 = SubResource("TileSetAtlasSource_al63b")
+sources/5 = SubResource("TileSetScenesCollectionSource_ijg7i")
