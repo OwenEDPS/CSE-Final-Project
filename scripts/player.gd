@@ -8,6 +8,7 @@ const MAX_AIR_JUMPS = 1
 
 var air_jumps_left = 0
 var did_double_jump = false
+var restarting = false
 
 
 func _physics_process(delta: float) -> void:
@@ -65,4 +66,18 @@ func _physics_process(delta: float) -> void:
 		$AnimatedSprite2D.play("idle")
 
 func restart() -> void:
-	get_tree().reload_current_scene.call_deferred()
+	if restarting:
+		return
+	restarting = true
+	_swap_in_fresh_level.call_deferred()
+
+
+# Swap levels in one frame so there's no blank frame
+func _swap_in_fresh_level() -> void:
+	var tree := get_tree()
+	var old_level := tree.current_scene
+	var new_level: Node = load(old_level.scene_file_path).instantiate()
+	tree.root.remove_child(old_level)
+	old_level.queue_free()
+	tree.root.add_child(new_level)
+	tree.current_scene = new_level
