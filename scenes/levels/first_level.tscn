@@ -1,12 +1,12 @@
 [gd_scene format=4 uid="uid://bdtgccipj8i1j"]
 
 [ext_resource type="TileSet" uid="uid://q42y47dl2ltd" path="res://scenes/levels/main_tileset.tres" id="1_gy01a"]
-[ext_resource type="Texture2D" path="res://Assets/Backgrounds/sky.png" id="4_sky"]
-[ext_resource type="Texture2D" path="res://Assets/Backgrounds/far.png" id="5_far"]
-[ext_resource type="Texture2D" path="res://Assets/Backgrounds/mid.png" id="6_mid"]
-[ext_resource type="Texture2D" path="res://Assets/Backgrounds/near.png" id="7_near"]
 [ext_resource type="PackedScene" uid="uid://jwsvx25ss8tm" path="res://scenes/player/player.tscn" id="2_r7qys"]
 [ext_resource type="PackedScene" uid="uid://vphwlrkmm5s7" path="res://scenes/levels/flag.tscn" id="3_r7qys"]
+[ext_resource type="Texture2D" uid="uid://c2tsm6cq06brk" path="res://Assets/Backgrounds/sky.png" id="4_sky"]
+[ext_resource type="Texture2D" uid="uid://bu7tpvvcycku3" path="res://Assets/Backgrounds/far.png" id="5_far"]
+[ext_resource type="Texture2D" uid="uid://dfub7nb8ifnmo" path="res://Assets/Backgrounds/mid.png" id="6_mid"]
+[ext_resource type="Texture2D" uid="uid://g810fy2dolcc" path="res://Assets/Backgrounds/near.png" id="7_near"]
 
 [node name="First Level" type="Node2D" unique_id=1307019866]
 
@@ -23,30 +23,30 @@ texture = ExtResource("4_sky")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="FarMountains" type="Parallax2D" parent="."]
+[node name="FarMountains" type="Parallax2D" parent="." unique_id=1264271594]
 scroll_scale = Vector2(0.15, 0.15)
 scroll_offset = Vector2(0, -40.5)
 repeat_size = Vector2(480, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="FarMountains"]
+[node name="Sprite2D" type="Sprite2D" parent="FarMountains" unique_id=627875636]
 texture = ExtResource("5_far")
 centered = false
 
-[node name="MidTrees" type="Parallax2D" parent="."]
+[node name="MidTrees" type="Parallax2D" parent="." unique_id=750434341]
 scroll_scale = Vector2(0.35, 0.35)
 scroll_offset = Vector2(0, -94.5)
 repeat_size = Vector2(480, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="MidTrees"]
+[node name="Sprite2D" type="Sprite2D" parent="MidTrees" unique_id=1968801322]
 texture = ExtResource("6_mid")
 centered = false
 
-[node name="NearTrees" type="Parallax2D" parent="."]
+[node name="NearTrees" type="Parallax2D" parent="." unique_id=1286925650]
 scroll_scale = Vector2(0.6, 0.6)
 scroll_offset = Vector2(0, -162)
 repeat_size = Vector2(480, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="NearTrees"]
+[node name="Sprite2D" type="Sprite2D" parent="NearTrees" unique_id=777983222]
 texture = ExtResource("7_near")
 centered = false
 

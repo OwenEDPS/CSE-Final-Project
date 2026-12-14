@@ -4,7 +4,7 @@ extends CharacterBody2D
 const SPEED = 150
 const JUMP_VELOCITY = -300.0
 const DOUBLE_JUMP_VELOCITY = -250.0
-const MAX_AIR_JUMPS = 10
+const MAX_AIR_JUMPS = 1
 
 var air_jumps_left = 0
 var did_double_jump = false
