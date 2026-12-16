@@ -4,6 +4,7 @@
 [ext_resource type="TileSet" uid="uid://q42y47dl2ltd" path="res://scenes/levels/main_tileset.tres" id="2_ra442"]
 [ext_resource type="PackedScene" uid="uid://jwsvx25ss8tm" path="res://scenes/player/player.tscn" id="3_fiq81"]
 [ext_resource type="PackedScene" uid="uid://vphwlrkmm5s7" path="res://scenes/objects/flag.tscn" id="4_l37oo"]
+[ext_resource type="PackedScene" uid="uid://dr6nd47ltttdo" path="res://scenes/ui/level_timer.tscn" id="5_l37oo"]
 
 [node name="Level 2" type="Node2D" unique_id=1175355035]
 
@@ -17,3 +18,5 @@ position = Vector2(33, -32)
 
 [node name="flag" parent="." unique_id=721959742 instance=ExtResource("4_l37oo")]
 position = Vector2(743, -54)
+
+[node name="LevelTimer" parent="." unique_id=1893346171 instance=ExtResource("5_l37oo")]
