@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dr6nd47ltttdo"]
+
+[ext_resource type="FontFile" uid="uid://btqxergrxftuy" path="res://assets/fonts/Silkscreen-Regular.ttf" id="1_787jb"]
+[ext_resource type="Script" uid="uid://crul2ywiquy15" path="res://scenes/ui/level_timer.gd" id="1_jqv4f"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lafx3"]
+font = ExtResource("1_787jb")
+
+[node name="LevelTimer" type="CanvasLayer" unique_id=1893346171]
+script = ExtResource("1_jqv4f")
+
+[node name="Label" type="Label" parent="." unique_id=1276333517]
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 48.0
+offset_bottom = 27.0
+text = "0.00"
+label_settings = SubResource("LabelSettings_lafx3")
