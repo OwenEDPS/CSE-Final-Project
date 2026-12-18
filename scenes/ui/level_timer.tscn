@@ -16,3 +16,10 @@ offset_right = 48.0
 offset_bottom = 27.0
 text = "0.00"
 label_settings = SubResource("LabelSettings_lafx3")
+
+[node name="Best" type="Label" parent="."]
+offset_left = 8.0
+offset_top = 24.0
+offset_right = 108.0
+offset_bottom = 47.0
+label_settings = SubResource("LabelSettings_lafx3")
