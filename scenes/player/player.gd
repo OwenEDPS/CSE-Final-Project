@@ -66,17 +66,21 @@ func _physics_process(delta: float) -> void:
 		$AnimatedSprite2D.play("idle")
 
 func restart() -> void:
+	go_to_level(get_tree().current_scene.scene_file_path)
+
+
+func go_to_level(level_path: String) -> void:
 	if restarting:
 		return
 	restarting = true
-	_swap_in_fresh_level.call_deferred()
+	_swap_level.call_deferred(level_path)
 
 
 # Swap levels in one frame so there's no blank frame
-func _swap_in_fresh_level() -> void:
+func _swap_level(level_path: String) -> void:
 	var tree := get_tree()
 	var old_level := tree.current_scene
-	var new_level: Node = load(old_level.scene_file_path).instantiate()
+	var new_level: Node = load(level_path).instantiate()
 	tree.root.remove_child(old_level)
 	old_level.queue_free()
 	tree.root.add_child(new_level)
