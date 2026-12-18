@@ -19,5 +19,6 @@ position = Vector2(33, -176)
 
 [node name="flag" parent="." unique_id=721959742 instance=ExtResource("4_l37oo")]
 position = Vector2(3592, -50)
+next_level = "res://scenes/levels/level_5.tscn"
 
 [node name="LevelTimer" parent="." unique_id=1893346171 instance=ExtResource("5_l37oo")]
